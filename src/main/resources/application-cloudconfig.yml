@@ -1,0 +1,14 @@
+spring:
+  eureka-client:
+    name: http://eureka-client
+  application:
+    name: eureka-client-main
+  config:
+    import: 'optional:configserver:'
+  cloud:
+    config:
+      uri: http://config:config@localhost:8888
+server:
+  port: 8082
+
+
